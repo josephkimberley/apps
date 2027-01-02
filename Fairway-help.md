@@ -3,11 +3,11 @@
 
 <h2>How do I start?</h2>
 
-<p>Tap Choose a course. Search by name or town in England, or add a course anywhere. Select 9 or 18 holes and save. In 1.1, enter your total or tap Score by hole, then tap Save round when you finish. Closing the scorecard discards unsaved changes. In 1.0, tap your score for each hole or choose Enter total instead.</p>
+<p>In 1.1, select 9 or 18 holes and the date you played. Tap Choose a course to search England by name or town, or add a course anywhere. Save the course and tap Log your first round. Enter your total or tap Score by hole, then tap Save round when you finish. Closing the scorecard discards unsaved changes. In 1.0, choose your course and tap your score for each hole or choose Enter total instead.</p>
 
 <h2>Where is my estimate?</h2>
 
-<p>Enter the course rating and slope rating for the tees and hole count you played. Use the nine-hole ratings for a nine-hole score. Tap any saved round and choose Add ratings or Tee details to update it. You need three rated 18-hole rounds or their equivalent. Try All courses if you have been switching clubs.</p>
+<p>Enter the course rating and slope rating for the tees and hole count you played. Use the nine-hole ratings for a nine-hole score. In 1.1, tap a saved round and open Tee details from the course menu to update its ratings. One rated nine or eighteen is enough. Fairway doubles the score differential for a single nine. From 54 rated holes, it uses your best results. Version 1.0 requires three rated 18-hole rounds or their equivalent. Try All courses if you have been switching clubs.</p>
 
 <h2>How do I correct a score?</h2>
 
